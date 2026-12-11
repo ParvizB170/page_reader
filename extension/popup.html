@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Listen to Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Listen to Page</h1>
+    
+    <div class="controls-row">
+      <button id="start-btn" class="btn primary">Start</button>
+      <button id="pause-btn" class="btn secondary">Pause</button>
+      <button id="stop-btn" class="btn danger">Stop</button>
+    </div>
+
+    <div class="setting-group">
+      <label for="voice-select">Voice</label>
+      <select id="voice-select">
+        <option value="">Default Voice</option>
+      </select>
+    </div>
+
+    <div class="setting-group">
+      <div class="label-row">
+        <label for="speed-slider">Speed</label>
+        <span id="speed-value">1.0x</span>
+      </div>
+      <input type="range" id="speed-slider" min="0.5" max="2.0" step="0.1" value="1.0">
+    </div>
+
+    <div id="status-display" class="status">Ready</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
